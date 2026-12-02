@@ -516,4 +516,5 @@
     <string name="config_authorizer_none_system_app_tips">En tant qu\'installateur système, la plupart des options ici ne sont pas nécessaires.</string>
     <string name="config_install_reason">Raison de l\'installation</string>
     <string name="config_install_reason_unknown">Inconnu</string>
+    <string name="app_name">Installateur de paquet</string>
 </resources>

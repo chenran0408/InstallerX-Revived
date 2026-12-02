@@ -1015,4 +1015,5 @@
     <string name="theme_settings_miuix_os_version">Versión de la interfaz de usuario de Miuix</string>
     <string name="theme_settings_miuix_os3">OS3</string>
     <string name="theme_settings_miuix_os4">OS4</string>
+    <string name="app_name">Instalador de paquetes</string>
 </resources>

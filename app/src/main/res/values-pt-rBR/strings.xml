@@ -1005,4 +1005,5 @@
     <string name="theme_settings_miuix_os_version">Interface MIUIX</string>
     <string name="theme_settings_miuix_os3">OS3</string>
     <string name="theme_settings_miuix_os4">OS4</string>
+    <string name="app_name">Instalador de pacotes</string>
 </resources>

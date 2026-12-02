@@ -1005,4 +1005,5 @@
     <string name="network_app_name_resources">APKリソース</string>
     <string name="network_app_name_server_desc">サーバー上のファイル名を使用して、分析を高速化します。</string>
     <string name="network_app_name_resources_desc">APKリソースからアプリ名を読み取ります。分析に時間がかかる場合があります。</string>
+    <string name="app_name">パッケージインストーラー</string>
 </resources>
