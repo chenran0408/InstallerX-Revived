@@ -36,7 +36,10 @@ android {
         applicationId = project.findProperty("APP_ID") as String? ?: "com.rosan.installer.x.revived"
 
         // Version control retrieved from git, with a build-plugin fallback when git is unavailable.
-        versionCode = project.getGitCommitCount()
+        // VERSION_CODE / VERSION_NAME project properties take precedence (see gradle.properties),
+        // which lets a fork pin an exact version instead of deriving it from git history.
+        versionCode = (project.findProperty("VERSION_CODE") as String?)?.toIntOrNull()
+            ?: project.getGitCommitCount()
         versionName = project.getBaseVersionName()
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"

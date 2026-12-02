@@ -4,7 +4,9 @@ import org.gradle.api.Project
 
 object BuildConfig {
     const val COMPILE_SDK = 37
-    const val COMPILE_SDK_MINOR = 0
+    // Fork note: bumped from 0 to 2 because the miuix 0.9.5-beta01 artifacts
+    // resolved from Maven Central are themselves compiled against API 37.2.
+    const val COMPILE_SDK_MINOR = 2
     const val TARGET_SDK = 37
     const val MIN_SDK = 26
     const val JDK_VERSION = 25
