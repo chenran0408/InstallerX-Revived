@@ -27,10 +27,12 @@ aboutLibraries = "15.3.0"
 appiconloader = "1.5.0"
 androidx-annotation = "1.11.0"
 timber = "5.0.1"
-# Fork note: upstream pins "0.9.4-9d4b9c85-SNAPSHOT", which is only published to
-# GitHub Packages and therefore needs a PAT with `read:packages`.
-# 0.9.5-beta01 is the closest release available on Maven Central, so local builds
-# do not require credentials. Restore the SNAPSHOT if you have a PAT configured.
+# Fork note: upstream pins "0.9.4-9d4b9c85-SNAPSHOT" (commit dated 2026-11-12), but that
+# snapshot has been purged from GitHub Packages -- only 0.9.5-* remains, and the newer
+# snapshots renamed the whole miuix-icons API (MiuixIcons.Regular/Glass/Basic are gone),
+# so upstream code as pinned no longer compiles against them.
+# 0.9.5-beta01 (Maven Central, 2026-11-17) is the closest coherent release to the pin:
+# module versions match, and it needs no GitHub Packages credentials.
 miuix = "0.9.5-beta01"
 okhttp = "5.5.1"
 monetcompat = "0.4.1"
