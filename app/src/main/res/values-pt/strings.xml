@@ -909,4 +909,5 @@
     <string name="unarchive_action_clear_storage">Limpar armazenamento</string>
     <string name="unarchive_action_app_settings">Configurações da app</string>
     <string name="installer_result_pending">Outra instalação já está em andamento. Aguarde até que ela termine e tente novamente.</string>
+    <string name="app_name">Instalador de pacotes</string>
 </resources>

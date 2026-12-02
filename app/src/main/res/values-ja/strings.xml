@@ -943,4 +943,5 @@
     <string name="config_scope_apps">アプリ</string>
     <string name="config_scope_unknown_group">不明なスコープ</string>
     <string name="sort_by_show_unknown_scope">不明なスコープを表示</string>
+    <string name="app_name">パッケージインストーラー</string>
 </resources>

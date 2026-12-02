@@ -483,4 +483,5 @@
     <string name="installer_settings_xposed_detection">كشف xposed</string>
     <string name="installer_settings_signature_check">التحقق من التوقيع</string>
     <string name="config_check_app_signature">التحقق من تواقيع التطبيق</string>
+    <string name="app_name">مثبت الحزمة</string>
 </resources>

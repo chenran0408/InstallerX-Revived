@@ -354,4 +354,5 @@
     <string name="setting_lsposed_module_title">เปิดใช้งาน Module LSPosed</string>
     <string name="setting_lsposed_module_desc">https://hosted.weblate.org/translate/installerx-revived/strings/th/?checksum=c3922ec43ed674ea</string>
     <string name="home_stat_authorizers">./gradlew assembleUnstableDebug</string>
+    <string name="app_name">ตัวติดตั้งแพ็คเกจ</string>
 </resources>
